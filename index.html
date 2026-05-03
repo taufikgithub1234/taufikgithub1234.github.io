@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Taufik</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+/* html{
+  scroll-behavior: smooth;
+} */
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+  z-index:9999;
+  position: fixed;
+}
+.nav{
+  background: red;
+}
+.hero-img::after,
+.bg-shape{
+  pointer-events: none;
+}
+
+nav h2{
+  color:#3b82f6;
+}
+
+nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#3b82f6;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:0 8%;
+}
+
+.hero-text h1{
+  font-size:3.5rem;
+}
+
+.hero-text h1 span{
+  color:#3b82f6;
+}
+
+.hero-text p{
+  margin:15px 0;
+  color:#cbd5f5;
+}
+
+.btn{
+  padding:12px 25px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  margin-right:10px;
+}
+
+.btn-primary{
+  background:#3b82f6;
+  color:white;
+}
+
+.btn-outline{
+  background:transparent;
+  border:1px solid #3b82f6;
+  color:#3b82f6;
+}
+
+/* HERO IMAGE STYLE */
+.hero-img{
+  position:relative;
+}
+
+.hero-img img{
+  width:100%;
+  border-radius:20px;
+}
+
+.hero-img{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* SHAPE BARU (LEBIH KECIL & MODERN) */
+.bg-shape{
+  position:absolute;
+  width:280px;
+  height:280px;
+  background: radial-gradient(circle, #3b82f6, #1e3a8a);
+  filter: blur(60px);
+  opacity: 0.6;
+  z-index:-1;
+  border-radius:50%;
+}
+
+/* IMAGE STYLE */
+.hero-img img{
+  width:320px;
+  border-radius:20px;
+  border:2px solid rgba(255,255,255,0.1);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* HOVER EFFECT */
+.hero-img img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(59,130,246,0.4);
+}
+.hero-img::after{
+  content:"";
+  position:absolute;
+  width:400px;
+  height:200px;
+  border:5px solid rgba(255,255,255,0.1);
+  border-radius:50%;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+/* SECTION */
+section{
+  padding:80px 8%;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.title h2{
+  color:#3b82f6;
+}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.about img{
+  width:100%;
+  border-radius:15px;
+}
+
+.box-info{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+}
+
+.info{
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  background:#3b82f6;
+  transform:translateY(-10px);
+}
+
+/* PROJECT */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.project-card{
+  background:#1e293b;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.project-card img{
+  width:100%;
+}
+
+.project-card p{
+  padding:10px;
+}
+
+/* SKILLS */
+.skills{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+
+.skill-bar{
+  margin-bottom:15px;
+}
+
+.bar{
+  height:8px;
+  background:#1e293b;
+  border-radius:10px;
+}
+
+.fill{
+  height:100%;
+  background:#3b82f6;
+  border-radius:10px;
+}
+
+/* TESTIMONIAL */
+.testi{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.testi-card{
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+/* GLOBAL SMOOTH */
+*{
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.btn:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #3b82f6;
+}
+
+/* NAV LINK UNDERLINE */
+nav a{
+  position: relative;
+}
+
+nav a::after{
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #3b82f6;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+nav a:hover::after{
+  width: 100%;
+}
+
+/* CARD HOVER */
+.card:hover{
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+}
+
+/* PROJECT IMAGE HOVER */
+.project-card{
+  overflow: hidden;
+}
+
+.project-card img{
+  transition: 0.5s;
+}
+
+.project-card:hover img{
+  transform: scale(1.1);
+}
+
+/* TESTIMONIAL HOVER */
+.testi-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(59,130,246,0.3);
+}
+
+/* HERO IMAGE HOVER */
+.hero-img img:hover{
+  transform: scale(1.05);
+}
+
+/* SKILL BAR ANIMATION */
+.fill{
+  width: 0;
+  animation: loadBar 2s forwards;
+}
+
+@keyframes loadBar{
+  from{width:0}
+}
+.cursor{
+  color:#3b82f6;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink{
+  0%, 50%, 100%{opacity:1;}
+  25%, 75%{opacity:0;}
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+  <nav>
+    <h2>TFKdev</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#porject">Projects</a></li>
+      <li><a href="#skil">Skill</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  
+  <section class="hero" id="home">
+    <div class="hero-text" >
+      <h1>Greetings, Welcome to <br><span>TFKdev</span></h1>
+      <h2><span id="typing"></span><span class="cursor">|</span></h2>
+      <p>Create innovation, amaze the world</p>
+
+      <button class="btn btn-primary">See Product</button>
+      <button class="btn btn-outline">Contact us</button>
+    </div>
+
+  <div class="hero-img">
+    <div class="bg-shape"></div>
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section  id="about">
+  <div class="title">
+    <h2 >About Us</h2>
+  </div>
+
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+    <div>
+      <p>We focused on innovation, Creativity dan Efficiency.</p>
+
+      <div class="box-info">
+        <div class="info">3+ Years</div>
+        <div class="info">20+ Project</div>
+        <div class="info">UI/UX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="title" ><h2>Services</h2></div>
+
+  <div class="services">
+    <div class="card">Web Development</div>
+    <div class="card">Responsive Design</div>
+    <div class="card">UI/UX Design</div>
+    <div class="card">Optimization</div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section  id="porject">
+  <div class="title"><h2>Projects</h2></div>
+
+  <div class="projects">
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+      <p>E-Commerce</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+      <p>Dashboard</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6">
+      <p>Landing Page</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skil">
+  <div class="title"><h2>Skills</h2></div>
+
+  <div class="skills">
+    <div>
+      <p>HTML</p>
+      <div class="bar"><div class="fill" style="width:90%"></div></div>
+
+      <p>CSS</p>
+      <div class="bar"><div class="fill" style="width:85%"></div></div>
+
+      <p>JS</p>
+      <div class="bar"><div class="fill" style="width:75%"></div></div>
+    </div>
+
+    <div>
+      <p>React</p>
+      <div class="bar"><div class="fill" style="width:70%"></div></div>
+
+      <p>Laravel</p>
+      <div class="bar"><div class="fill" style="width:80%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+  <div class="title"><h2>Testimonials</h2></div>
+
+  <div class="testi">
+    <div class="testi-card">"Nice job and super fast!"</div>
+    <div class="testi-card">"Very modern design"</div>
+    <div class="testi-card">"Highly recommended"</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Taufik. All rights reserved</p>
+</footer>
+<script>
+const cursor = document.createElement("div");
+document.body.appendChild(cursor);
+
+cursor.style.width = "20px";
+cursor.style.height = "20px";
+cursor.style.borderRadius = "50%";
+cursor.style.background = "rgba(59,130,246,0.7)";
+cursor.style.position = "fixed";
+cursor.style.pointerEvents = "none";
+cursor.style.zIndex = "9999";
+cursor.style.transition = "0.1s";
+
+document.addEventListener("mousemove", (e) => {
+  cursor.style.left = e.clientX + "px";
+  cursor.style.top = e.clientY + "px";
+});
+
+document.querySelectorAll('nav a').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+
+    // ✅ Kalau link internal (#), baru smooth scroll
+    if (href.startsWith("#")) {
+      e.preventDefault();
+
+      const target = document.querySelector(href);
+
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    }
+    // ❌ Kalau link ke file lain (about.html) → biarkan default
+  });
+});
+
+
+
+const texts = [
+  "Web Developer ",
+  "Frontend Developer ",
+  "UI/UX Designer ",
+  "Freelancer ",
+  "Creative Coder "
+];
+
+let i = 0;      // index teks
+let j = 0;      // index huruf
+let isDeleting = false;
+
+const typingElement = document.getElementById("typing");
+
+function typeEffect() {
+  let currentText = texts[i];
+
+  if (isDeleting) {
+    typingElement.textContent = currentText.substring(0, j--);
+  } else {
+    typingElement.textContent = currentText.substring(0, j++);
+  }
+
+  let speed = isDeleting ? 50 : 100;
+
+  if (!isDeleting && j === currentText.length) {
+    speed = 1500; // pause setelah selesai ketik
+    isDeleting = true;
+  } else if (isDeleting && j === 0) {
+    isDeleting = false;
+    i = (i + 1) % texts.length;
+  }
+
+  setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+
+</script>
+</body>
+</html>
